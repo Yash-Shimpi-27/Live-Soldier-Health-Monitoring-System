@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-03-31T11:04:06Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.6.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "soldier"
+        },
+        "Owner": "devdatta shelar <devdattashelar2346@gmail.com>",
+        "Size": {
+            "X": 65.71,
+            "Y": 55.87
+        }
+    }
+}
