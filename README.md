@@ -13,6 +13,20 @@ B.E. (E&TC) final-year project by a team of three, P.E.S. Modern College of Engi
 - Web dashboard (`index.html`, `app.js`, `style.css`)
 - Custom PCB
 
+## Screenshots
+**Web dashboard.** Unit 01 is linked to the device (shown with no finger on the sensor). The other units are simulated demo data.
+
+<img src="images/web_dashboard.png" alt="Web dashboard" width="600">
+
+**Ubidots cloud dashboard.** Data received from the device. BPM and SpO2 are simulated values, and gas is the raw ADC reading.
+
+<img src="images/ubidots_dashboard.png" alt="Ubidots dashboard" width="600">
+
+**SMS reply** to the `LOC` command.
+
+<img src="images/sms_reply.png" alt="SMS reply" width="300">
+
+
 ## Hardware
 | Module | Purpose | ESP32 pins |
 |---|---|---|
