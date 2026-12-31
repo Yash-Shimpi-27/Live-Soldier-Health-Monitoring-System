@@ -105,29 +105,37 @@ flowchart TD
 
 ### Hardware Prototype
 
-![Hardware Prototype](images/prototype.jpg)
+<p align="center">
+  <img src="images/prototype.jpg" alt="Hardware Prototype" width="450">
+</p>
 
 ### Custom PCB Design
 
-**3D PCB Render**
+<p align="center">
+  <img src="images/pcb_render.jpg" alt="PCB 3D Render" width="400">
+</p>
 
-![PCB Render](images/pcb_render.jpg)
-
-**PCB Layout**
-
-![PCB Layout](images/pcb_layout.jpg)
+<p align="center">
+  <img src="images/pcb_layout.jpg" alt="PCB Layout" width="400">
+</p>
 
 ### IoT Cloud Dashboard
 
-![Ubidots Dashboard](images/ubidots_dashboard.png)
+<p align="center">
+  <img src="images/ubidots_dashboard.png" alt="Ubidots Dashboard" width="550">
+</p>
 
 ### Web Monitoring Dashboard
 
-![Web Dashboard](images/web_dashboard.png)
+<p align="center">
+  <img src="images/web_dashboard.png" alt="Web Dashboard" width="550">
+</p>
 
 ### SMS Location Response
 
-![SMS Reply](images/sms_reply.png)
+<p align="center">
+  <img src="images/sms_reply.png" alt="SMS Reply" width="250">
+</p>
 
 ## Software and Technologies
 
